@@ -34,7 +34,7 @@
 
 **Testes & Automação**
 
-<img src="https://skillicons.dev/icons?i=cypress,sentry,github,npm&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cypress,github,npm&theme=dark" />
 
 ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=for-the-badge&logo=Puppeteer&logoColor=black)
