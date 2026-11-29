@@ -15,17 +15,19 @@
 
 **Linguagens**
 
-<img src="https://skillicons.dev/icons?i=python,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,nodejs,bun,bash&theme=dark" />
 
 **Dados & ML**
 
 <img src="https://skillicons.dev/icons?i=anaconda&theme=dark" />
 
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
+![uv](https://img.shields.io/badge/uv-%23DE5FE9.svg?style=for-the-badge&logo=uv&logoColor=white)
 
 **Cloud & Deploy**
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,firebase,cloudflare,vercel,netlify&theme=dark" />
+<img src="https://skillicons.dev/icons?i=docker,aws,gcp,firebase,cloudflare,vercel,netlify&theme=dark" />
 
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white)
 ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white)
