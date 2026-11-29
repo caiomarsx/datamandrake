@@ -20,6 +20,7 @@
 **Dados & ML**
 
 <img src="https://skillicons.dev/icons?i=anaconda,sklearn&theme=dark" />
+
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
@@ -29,6 +30,7 @@
 **Cloud & Deploy**
 
 <img src="https://skillicons.dev/icons?i=aws,gcp,firebase,cloudflare,vercel,netlify&theme=dark" />
+
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white)
 ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white)
 ![Vultr](https://img.shields.io/badge/Vultr-007BFC.svg?style=for-the-badge&logo=vultr&logoColor=white)
@@ -37,6 +39,7 @@
 **Testes & Automação**
 
 <img src="https://skillicons.dev/icons?i=selenium,jest,cypress,sentry,github,npm&theme=dark" />
+
 ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=for-the-badge&logo=Puppeteer&logoColor=black)
 ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white)
